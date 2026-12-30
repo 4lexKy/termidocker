@@ -39,8 +39,8 @@ Probado en:
 ./termidocker
 
     Escribe 'x' para modo exclusivo (solo docker)
-    Escribe 'h' para modo hibrido (docker+terminal)
-    Pulsa enter (vacío == 'h'): h
+    Escribe 'h' para modo híbrido (docker+terminal)
+    Pulsa intro (vacío == 'h'): h
 
     Escribe "exit" para salir...
 
